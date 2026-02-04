@@ -5,10 +5,10 @@ import  ReviewCard  from "@/components/Review-Card.jsx"
 import AnimatedGradientTextDemo from "./Animation-text"
 const reviews = [
   {
-    name: "Jack",
-    username: "@jack",
-    body: "I've never seen anything like this before. It's amazing. I love it.",
-    img: "https://avatar.vercel.sh/jack",
+    name: "Rachhun",
+    username: "@Rachhun",
+    body: "Emm nas brother",
+    img: "480205892_1382269386462193_5452229823513060872_n.jpg",
   },
   {
     name: "Jill",
