@@ -28,7 +28,6 @@ const Product = ({ products = [], selectedCategory = "all" }) => {
         description={product.description}
         price={product.price}
         item={product.item}
-
       />
     ))
   ) : (

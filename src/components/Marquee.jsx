@@ -11,35 +11,36 @@ const reviews = [
     img: "480205892_1382269386462193_5452229823513060872_n.jpg",
   },
   {
-    name: "Jill",
-    username: "@jill",
-    body: "I don't know what to say. I'm speechless. This is amazing.",
-    img: "https://avatar.vercel.sh/jill",
+    name: "Vannak Dano",
+    username: "@Vannak Dano",
+    body: "យាយថា typing ឮអេមណាស់បង😍",
+    img: "Photo.jpg",
+  },
+
+ {
+    name: "Toshi Fukami",
+    username: "@Toshi-Fukami",
+    body: "អីវ៉ាន់ល្អណាស់បង😍",
+    img: "Plane.jpg",
   },
   {
-    name: "John",
-    username: "@john",
-    body: "I'm at a loss for words. This is amazing. I love it.",
-    img: "https://avatar.vercel.sh/john",
+    name: "Vannak Dano",
+    username: "@Vannak Dano",
+    body: "យាយថា typing ឮអេមណាស់បង😍",
+    img: "Photo.jpg",
   },
   {
-    name: "Jane",
-    username: "@jane",
-    body: "I'm at a loss for words. This is amazing. I love it.",
-    img: "https://avatar.vercel.sh/jane",
+    name: "លឹម លីណា",
+    username: "@លឹម លីណា",
+    body: "Good keyboard I like it ❤️.",
+    img: "profile.jpg",
   },
-  {
-    name: "Jenny",
-    username: "@jenny",
-    body: "I'm at a loss for words. This is amazing. I love it.",
-    img: "https://avatar.vercel.sh/jenny",
-  },
-  {
-    name: "James",
-    username: "@james",
-    body: "I'm at a loss for words. This is amazing. I love it.",
-    img: "https://avatar.vercel.sh/james",
-  },
+  // {
+  //   name: "James",
+  //   username: "@james",
+  //   body: "I'm at a loss for words. This is amazing. I love it.",
+  //   img: "https://avatar.vercel.sh/james",
+  // },
 ]
 const firstRow = reviews.slice(0, reviews.length / 2)
 const secondRow = reviews.slice(reviews.length / 2)
@@ -47,12 +48,12 @@ const marquee = ()=>{
     return(
         <div className="relative flex w-full  flex-col items-center justify-center overflow-hidden">
       <AnimatedGradientTextDemo/>
-      <Marquee pauseOnHover className="[--duration:20s]">
+      <Marquee pauseOnHover className="[--duration:20s] rounded-[50%] "style={{ fontFamily: "'Kantumruy Pro', sans-serif" }}>
         {firstRow.map((review) => (
           <ReviewCard key={review.username} {...review} />
         ))}
       </Marquee>
-      <Marquee reverse pauseOnHover className="[--duration:20s]">
+      <Marquee reverse pauseOnHover className="[--duration:20s] "style={{ fontFamily: "'Kantumruy Pro', sans-serif" }}>
         {secondRow.map((review) => (
           <ReviewCard key={review.username} {...review} />
         ))}
